@@ -226,10 +226,5 @@ LinkedIn: https://linkedin.com/in/varsha-sree-22a0572a7
 
 ---
 
-## 📜 License
-
-This project is licensed under the MIT License.
-
----
 
 ⭐ If you found this project useful, don't forget to Star this repository.
